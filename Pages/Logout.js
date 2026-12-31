@@ -6,6 +6,6 @@ constructor(page){
 }
 async logout(){
 await this.page.locator("#logout2").click();
-await expect(thhis.page.locator("#login2")).toBeVisible()
+await expect(this.page.locator("#login2")).toBeVisible()
 }
 }
