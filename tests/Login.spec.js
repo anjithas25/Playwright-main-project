@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test'
-import {LoginPage1} from '../Pages/Login.js'
+import {LoginPage1} from '../pages/Login.js'
 import testData from '../Utils/TestData.json' with {type:'json'}
 
 test('Login to the application valid credentials',async ({page})=>{

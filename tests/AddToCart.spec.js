@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test'
-import {LoginPage1} from '../Pages/Login.js'
+import {LoginPage1} from '../pages/Login.js'
 import {cart} from '../Pages/AddToCart1.js'
 import testdata1 from '../Utils/TestData.json' with {type:'json'}
 test('Adding a product to the cart',async ({page})=>{
